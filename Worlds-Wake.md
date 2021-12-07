@@ -1,0 +1,72 @@
+# **Worlds Wake**
+
+## **Free Play Farming**
+
+### DPS: e1248, Gold: e226%**
+
+```
+Imani
+         Sashi
+Twins             Karen
+         Alacr             Mindy
+Hildr             Langl
+         Odile
+Jiaol
+```
+
+### Zero DPS Farm Odile Charges (SAVED FORMATION 5)
+
+* Pull TMs off the field
+* If your DPS doesn't drop to zero after the infects are out try hitting "upgrade them all" and making sure Dr. Evil's eyepatch is leveled appropriately.
+* Disable A79's projectile and explosions as well as Alacrity's metaphorphosis.
+* Desyncing Odile and Mindy's Hippos by disabling/enabling Hippos on Odile can also increase efficiency as does having Dros in the formation.
+
+```
+Mindy
+         Odile             
+Alacr             Agent    
+         Dr. E             Dros
+Jiaol             XXXXX        
+         Hildr
+XXXXX
+```
+
+## **T4**
+
+### Washed Up: Area 1000
+
+**Washed Up needs e536 with Oona (e585 without): e543 dps, e37% gold, Lingering Buffs 8% for +457% dps**
+
+```
+Adina L1L1L5
+                Evane BL6B
+Alacr L6BB                     Oona L1BL6
+                Langl L5BB                  Hermit L6L6L6
+Tiern BBL6                     Hildr L6BB
+                Twins L7L7L7
+Mindy BBL1
+```
+
+## **T5**
+
+### Watery Demise
+
+**DPS: e1212, Gold: e51%, Speed Buffs, area 1572, 4e16 idols**
+
+Jiaolong Max Level: 16475
+
+Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (43), Olympian Training (20).
+
+Puddles on Jiaolong, Tiernan, Hildr.
+
+Special Runes: [ Adina: 5, Alacr: 7, Hildr: 7, Jiaol: 8, Karen: 8, Mogra: 8, Sashi: 8, Tiern: 6 ]
+
+```
+Tiern L7L7L7
+                Hildr L7L8L7
+Jiaol L8L8L8                   Mogra L1L7L8
+                XXXXX                          Karen L6L6L6
+Adina L1L1L7                   Xochi L7L7L7
+                Sashi L8L8L8
+Alacr L8L8L7
+```
