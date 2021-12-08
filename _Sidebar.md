@@ -25,3 +25,8 @@
   * [Achieve Flight](https://github.com/godefroi/cotli-info/wiki/Achieve%20Flight)
   * [Dungeon Crawl](https://github.com/godefroi/cotli-info/wiki/Dungeon%20Crawl)
 </details>
+
+<details><summary><a href="https://github.com/godefroi/cotli-info/wiki/Special%20Formations">Special Formations</a></summary>
+
+  * [Super Casey](https://github.com/godefroi/cotli-info/wiki/SuperCasey)
+</details>
