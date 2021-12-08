@@ -2,7 +2,7 @@
 
 ## **Free Play Farming**
 
-### DPS: e1390, Gold: e461%
+### DPS: e1770, Gold: e961%
 
 Charge Odile.
 
