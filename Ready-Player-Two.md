@@ -56,7 +56,7 @@ Ended up having only e812 DPS and set to run with taskmaster on auto-progress ov
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (30).
 
-Runes: Agent(), Natal(), Uodia(), Carmen and Petunia (Soul-6 +gold 640%), Langl (Water-6 +gold 640%), Queen(), Mindy (Air-7 +dps 2560%, Fire-5 +mimic 2.5%),
+Runes: Agent(), Natal(), Euodia(), Carmen and Petunia (Soul-6 +gold 640%), Langl (Water-6 +gold 640%), Queen(), Mindy (Air-7 +dps 2560%, Fire-5 +mimic 2.5%),
        Imani (Air-5 +dps 640%), Kaine(), Karen (Water-3 +CoU 45%), Death (Earth-6 +dps 3200%, Soul-6 +dps 3200%, Fire-5 +level 1250),
        Odile (Water-3 +gold 80%, Thali (Water-4 +Lightning Ore 5e4%)
 
@@ -71,5 +71,5 @@ Agent L6L7E                                                    Death L7L7B
                Twins L7L7L7                   Kaine L1L1E
 Natal L7EL7                                                    Odile BBB
                Langl L7L7L7                   Karen L5L4L1
-Uodia L6BB                     Mindy L7L7L1                    Thali L5L5L6
+Euodia L6BB                    Mindy L7L7L1                    Thali L5L5L6
 ```
