@@ -33,11 +33,11 @@ Mogra    Santa             Jiaol             Karen
 * Desyncing Odile and Mindy's Hippos by disabling/enabling Hippos on Odile can also increase efficiency as does having Dros in the formation.
 
 ```
-                   Agent             X
-          Jiaol             Odile
-X    X             Dr. E             Mindy
-          Mogra             Euodi
-                   Hildr             X
+                           Agent             XXXXX
+                  Jiaol             Odile
+XXXXX    Zuzce             Dr. E             Mindy
+                  Mogra             Euodi
+                           Hildr             XXXXX
 ```
 
 
