@@ -50,6 +50,8 @@ Mindy             Agent              X
 
 Only Human Crusaders.  Debris falls from sky damaging Crusaders by 95% health every 5 seconds.  Every 20 seconds, random crusader will pontificate (disable all adjacent crusader Formation Abilities).
 
+Difficulty Multiplier appears to be 2.62 so equivalent free play area to reach would be 4205.
+
 Strategy is to charge Odile, then use formation which in free play gave e829 dps and e59% gold.
 
 Ended up having only e812 DPS and set to run with taskmaster on auto-progress overnight.  Woke up at area 1604.
@@ -60,7 +62,11 @@ Runes: Agent(), Natal(), Euodia(), Carmen and Petunia (Soul-6 +gold 640%), Langl
        Imani (Air-5 +dps 640%), Kaine(), Karen (Water-3 +CoU 45%), Death (Earth-6 +dps 3200%, Soul-6 +dps 3200%, Fire-5 +level 1250),
        Odile (Water-3 +gold 80%, Thali (Water-4 +Lightning Ore 5e4%)
 
-**Requires DPS e810-e815 DPS: e812 dps, e51%, Lingering Buffs +3740% DPS, +1450% spawn speed, +1475% gold.  Mission Adrenaline 0% 8.93e14 Idols**
+**Requires DPS e810-e815**
+
+**Ended up with  --  DPS: e812, Gold: e51%, Lingering Buffs +3740% DPS, +1450% spawn speed, +1475% gold.  Mission Adrenaline 0% 8.93e14 Idols**
+
+Gold percentage ended up lower which appears to have impacted DPS.
 
 Deathpuddle Max Level: 15150
 
