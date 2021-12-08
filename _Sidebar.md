@@ -13,7 +13,7 @@
     * [Playing it Old School](https://github.com/godefroi/cotli-info/wiki/Playing%20it%20Old%20School)
     * [Free for All](https://github.com/godefroi/cotli-info/wiki/Free%20for%20All)
     * [Fun and Games](https://github.com/godefroi/cotli-info/wiki/Fun%20and%20Games)
-    * [Under Fire](https://github.com/godefroi/cotli-info/wiki/Under%Fire)
+    * [Under Fire](https://github.com/godefroi/cotli-info/wiki/Under%20Fire)
     * [Sunday Stroll](https://github.com/godefroi/cotli-info/wiki/Sunday%20Stroll)
     * [Dark Dwellers](https://github.com/godefroi/cotli-info/wiki/Dark%20Dwellers)
     * [Making Waves](https://github.com/godefroi/cotli-info/wiki/Making%20Waves)
