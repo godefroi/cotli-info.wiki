@@ -1,5 +1,6 @@
-* [Home](https://github.com/godefroi/cotli-info/wiki/Home)
-* [Campaign Formations](https://github.com/godefroi/cotli-info/wiki/Campaign%20Formations)
+[Home](https://github.com/godefroi/cotli-info/wiki/Home)
+<details><summary markdown="span"><a href="https://github.com/godefroi/cotli-info/wiki/Campaign%20Formations">Campaign Formations</a></summary>
+
   * [World's Wake](https://github.com/godefroi/cotli-info/wiki/Worlds%20Wake)
   * [Descent into Darkness](https://github.com/godefroi/cotli-info/wiki/Descent%20into%20Darkness)
   * [Ghostbeard's Greed](https://github.com/godefroi/cotli-info/wiki/Ghostbeards%20Greed)
@@ -9,7 +10,10 @@
   * [Idols Through Time](https://github.com/godefroi/cotli-info/wiki/Idols%20Through%20Time)
   * [Amusement Park of Doom](https://github.com/godefroi/cotli-info/wiki/Amusement%20Park%20of%20Doom)
   * [Mme. Finklebottom's Revenge](https://github.com/godefroi/cotli-info/wiki/Mme%20Finklebottoms%20Revenge)
-* [Dungeon Formations](https://github.com/godefroi/cotli-info/wiki/Dungeon%20Formations)
+</details>
+
+<details><summary markdown="span"><a href="https://github.com/godefroi/cotli-info/wiki/Dungeon %20Formations">Dungeon Formations</a></summary>
+
   * [Playing it Old School](https://github.com/godefroi/cotli-info/wiki/Playing%20it%20Old%20School)
   * [Free for All](https://github.com/godefroi/cotli-info/wiki/Free%20for%20All)
   * [Fun and Games](https://github.com/godefroi/cotli-info/wiki/Fun%20and%20Games)
@@ -20,3 +24,4 @@
   * [Jungle Journey](https://github.com/godefroi/cotli-info/wiki/Jungle%20Journey)
   * [Achieve Flight](https://github.com/godefroi/cotli-info/wiki/Achieve%20Flight)
   * [Dungeon Crawl](https://github.com/godefroi/cotli-info/wiki/Dungeon%20Crawl)
+</details>
