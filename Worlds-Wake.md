@@ -49,7 +49,7 @@ Mindy BBL1
 
 ## **T5**
 
-### Watery Demise
+### Watery Demise: Area 1100 and 600 EP
 
 **DPS: e1212, Gold: e51%, Speed Buffs, area 1572, 4e16 idols**
 
