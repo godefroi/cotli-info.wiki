@@ -35,6 +35,8 @@ XXXXX
 
 ### Washed Up: Area 1000
 
+Hermit starts in formation and can't be removed.  No other Crusaders can deal DPS.  Area quest requirements are quadrupeled.  Monsters move much faster.
+
 **Washed Up needs e536 with Oona (e585 without): e543 dps, e37% gold, Lingering Buffs 8% for +457% dps**
 
 ```
@@ -50,6 +52,8 @@ Mindy BBL1
 ## **T5**
 
 ### Watery Demise: Area 1100 and 600 EP
+
+Human tagged Crusaders cannot be used.  Only Crusaders with 600 or more personal EP can be used.  Evie occupies a slot formation.  If you don't clear the area within 20 seconds, she wipes the formation.
 
 **DPS: e1212, Gold: e51%, Speed Buffs, area 1572, 4e16 idols**
 
