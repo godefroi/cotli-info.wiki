@@ -41,7 +41,9 @@ Mindy             Agent             X
 
 ## **T4**
 
-### Mutiny
+### Mutiny: Area 1500
+
+A bunch of the most popular Crusaders have been tossed in the brig.  This includes: RoboRabbit, Arachnobuddy, Mindy the Mime, President Billy Smithsonian, Sjin the Builder, Gemthel the Gourmet, Frosty the Snowman, Milgrid the Mining Mage, Bruno the Unicorn, The Evanescent, Mycall the Mushroom, Ana Guinness, Viktor the Vampire, Chef Casey, Langley the Conductor, Wrena the Fair, Xygallix, Carmen and Petunia, and Jiaolong the Guardian.
 
 **Requires DPS e677 (e643 with Oona): e655 dps, e48%, Lingering Buffs +50% spawn speed, 5.77e11 Idols**
 
@@ -159,3 +161,7 @@ Torak             Mogra             Rosoi
          Alacr             XXXXX
 Dr. A             Gemth             Evane
 ```
+
+### The Wellerman: Area 1200 and 700 EP
+
+Animal tagged Crusaders cannot be used.  Alivebeard randomly spawns, living at least 1.5 seconds.  Alivebeard has a projectile attack.  Only Crusaders with 700 or more personal EP can be used.  Crusaders' level and upgrade costs are increased.  Every non-boss area is now one of "collect 75 tea crates", "collect 75 sugar sacks", or "collect 1 rum cask".
