@@ -14,37 +14,37 @@
 
 <details><summary markdown="span"><a href="https://github.com/godefroi/cotli-info/wiki/Dungeon %20Formations">Dungeon Formations</a></summary>
 
+  * [Achieve Flight](https://github.com/godefroi/cotli-info/wiki/Achieve%20Flight)
+  * [Dark Dwellers](https://github.com/godefroi/cotli-info/wiki/Dark%20Dwellers)
+  * [Dungeon Crawl](https://github.com/godefroi/cotli-info/wiki/Dungeon%20Crawl)
   * [Playing it Old School](https://github.com/godefroi/cotli-info/wiki/Playing%20it%20Old%20School)
   * [Free for All](https://github.com/godefroi/cotli-info/wiki/Free%20for%20All)
   * [Fun and Games](https://github.com/godefroi/cotli-info/wiki/Fun%20and%20Games)
-  * [Under Fire](https://github.com/godefroi/cotli-info/wiki/Under%20Fire)
-  * [Sunday Stroll](https://github.com/godefroi/cotli-info/wiki/Sunday%20Stroll)
-  * [Dark Dwellers](https://github.com/godefroi/cotli-info/wiki/Dark%20Dwellers)
-  * [Making Waves](https://github.com/godefroi/cotli-info/wiki/Making%20Waves)
   * [Jungle Journey](https://github.com/godefroi/cotli-info/wiki/Jungle%20Journey)
-  * [Achieve Flight](https://github.com/godefroi/cotli-info/wiki/Achieve%20Flight)
-  * [Dungeon Crawl](https://github.com/godefroi/cotli-info/wiki/Dungeon%20Crawl)
+  * [Making Waves](https://github.com/godefroi/cotli-info/wiki/Making%20Waves)
+  * [Sunday Stroll](https://github.com/godefroi/cotli-info/wiki/Sunday%20Stroll)
+  * [Under Fire](https://github.com/godefroi/cotli-info/wiki/Under%20Fire)
 </details>
 
 <details><summary><a href="https://github.com/godefroi/cotli-info/wiki/Event%20Formations">Event Formations</a></summary>
 
-  * [Carnival of Sorrows](https://github.com/godefroi/cotli-info/wiki/Carnival%20of%20Sorrows)
-  * [Emo's New Moon](https://github.com/godefroi/cotli-info/wiki/Emos%20New%20Moon)
-  * [Kaine's Dinner of Doom](https://github.com/godefroi/cotli-info/wiki/Kaines%20Dinner%20of%20Doom)
-  * [The Nate Before Christmas](https://github.com/godefroi/cotli-info/wiki/The%20Nate%20Before%20Christmas)
-  * [Princess's Pool Party](https://github.com/godefroi/cotli-info/wiki/Princess%20Pool%20Party)
-  * [Carnage Cup](https://github.com/godefroi/cotli-info/wiki/Carnage%20Cup)
-  * [Merci's Mix Up](https://github.com/godefroi/cotli-info/wiki/Mercis%20Mix%20Up)
-  * [Hermit's Premature Party](https://github.com/godefroi/cotli-info/wiki/Hermits%20Premature%20Party)
-  * [Nate's Candy Conundrum](https://github.com/godefroi/cotli-info/wiki/Nates%20Candy%20Conundrum)
-  * [Superhero Spring](https://github.com/godefroi/cotli-info/wiki/Superhero%20Spring)
-  * [Gardner's of the Galaxy](https://github.com/godefroi/cotli-info/wiki/Gardners%20of%20the%20Galaxy)
-  * [Song of Thrones](https://github.com/godefroi/cotli-info/wiki/Song%20of%20Thrones)
-  * [Trek Through the Hidden Temple](https://github.com/godefroi/cotli-info/wiki/Trek%20Through%20the%20Hidden%20Temple)
   * [Alien Invasion Day](https://github.com/godefroi/cotli-info/wiki/Alien%20Invasion%20Day)
-  * [LittleFoot's Big Adventure](https://github.com/godefroi/cotli-info/wiki/LittleFoots%20Big%20Adventure)
+  * [Carnage Cup](https://github.com/godefroi/cotli-info/wiki/Carnage%20Cup)
+  * [Carnival of Sorrows](https://github.com/godefroi/cotli-info/wiki/Carnival%20of%20Sorrows)
   * [Dr. Evil's Summer Sabotage](https://github.com/godefroi/cotli-info/wiki/Dr%20Evils%20Summer%20Sabotage)
+  * [Emo's New Moon](https://github.com/godefroi/cotli-info/wiki/Emos%20New%20Moon)
+  * [Gardner's of the Galaxy](https://github.com/godefroi/cotli-info/wiki/Gardners%20of%20the%20Galaxy)
+  * [Hermit's Premature Party](https://github.com/godefroi/cotli-info/wiki/Hermits%20Premature%20Party)
+  * [Kaine's Dinner of Doom](https://github.com/godefroi/cotli-info/wiki/Kaines%20Dinner%20of%20Doom)
+  * [LittleFoot's Big Adventure](https://github.com/godefroi/cotli-info/wiki/LittleFoots%20Big%20Adventure)
+  * [Merci's Mix Up](https://github.com/godefroi/cotli-info/wiki/Mercis%20Mix%20Up)
+  * [Nate's Candy Conundrum](https://github.com/godefroi/cotli-info/wiki/Nates%20Candy%20Conundrum)
+  * [Princess's Pool Party](https://github.com/godefroi/cotli-info/wiki/Princess%20Pool%20Party)
   * [Sasha's Schoolhouse Scourge](https://github.com/godefroi/cotli-info/wiki/Sashas%20Schoolhouse%20Scourge)
+  * [Song of Thrones](https://github.com/godefroi/cotli-info/wiki/Song%20of%20Thrones)
+  * [Superhero Spring](https://github.com/godefroi/cotli-info/wiki/Superhero%20Spring)
+  * [The Nate Before Christmas](https://github.com/godefroi/cotli-info/wiki/The%20Nate%20Before%20Christmas)
+  * [Trek Through the Hidden Temple](https://github.com/godefroi/cotli-info/wiki/Trek%20Through%20the%20Hidden%20Temple)
 </details>
 
 <details><summary><a href="https://github.com/godefroi/cotli-info/wiki/Special%20Formations">Special Formations</a></summary>
