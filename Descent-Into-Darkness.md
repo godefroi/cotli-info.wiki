@@ -22,7 +22,9 @@ Not Done Yet
 
 ## **T4**
 
-### Inner Darkness
+### Inner Darkness: Area 1200
+
+A seer occupies a slot in the formation, changing places every 100 areas.  The seer reveals the true nature of adjacent Crusaders, reducing the effects of their Formation Abilities.  The Shadow Queen is always true to herself, making her immune to this effect.  If any Crusader is killed, your formation wipes. 
 
 **Inner Darkness needs e620 with Oona (e655 without): e639 dps, e40%, Lingering Buffs 10% for +320% dps, +354 gold find, +305% spawn speed.  2.93e11 Idols**
 
@@ -45,7 +47,9 @@ Arenv BL5L6                Tiern BL1L7                  Oona L6BL6
 
 ## **T5**
 
-### The Memory Remains
+### The Memory Remains: Area 1150 and 650 EP
+
+Evil tagged Crusaders cannot be used.  Only Crusaders with 650 or more personal EP can be used.  When killed, monsters come back to life as ghosts.  Ghosts live at least 3 seconds and don't drop quest items when killed.
 
 **DPS: e1332, Gold: e127%, Farm Odile Charges, Lingering Buffs +737% spawn speed.  4e16 Idols**
 
