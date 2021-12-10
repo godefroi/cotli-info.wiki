@@ -2,7 +2,7 @@
 
 ## **Free Play Farming**
 
-### DPS: e1770, Gold: e973%
+### DPS: e1820, Gold: e973%
 
 ```
 Mogra             Jiaol             Mindy
