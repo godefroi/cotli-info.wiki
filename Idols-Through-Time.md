@@ -107,10 +107,18 @@ Strategy is to grind stacks for Odile gold bonus skill.
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (30).
 
-Runes: Adina (Air-5 +dps 640%, Earth-5 +dps 640%), Hildr (Fire-5 +dps 640%, Water-6 +gold 640%, Soul-5 Mead Powered +25%), Imani (Air-5 +dps 640%),
-       Jiaolong (Earth-7 +dps 6400%, Soul-7 +dps 6400%, Fire-7 +level 1750, Air-5 Eternal Waterfall +75%), Jim (), Karen (Water-5 +CoU 75%),
-       Langley (Water-6 +gold 640%, Soul-6 +gold 1e4%), Mindy (Air-7 +dps 2560%, Fire-5 +mimic 2.5%), Odile (Water-5 +gold 320%),
-       Sashimi (Fire-6 +gold 640%, Earth-6 Treats, Splashing Cash, and More Treats +1500%), Tiern (Water-6 +dps 1280%, Air-6 +dps 1280%, Fire-3 Druidic Patterns +45%)
+Runes:
+* Adina (Air-5 +dps 640%, Earth-5 +dps 640%)
+* Hildr (Fire-5 +dps 640%, Water-6 +gold 640%, Soul-5 Mead Powered +25%)
+* Imani (Air-5 +dps 640%)
+* Jiaolong (Earth-7 +dps 6400%, Soul-7 +dps 6400%, Fire-7 +level 1750, Air-5 Eternal Waterfall +75%)
+* Jim ()
+* Karen (Water-5 +CoU 75%)
+* Langley (Water-6 +gold 640%, Soul-6 +gold 1e4%)
+* Mindy (Air-7 +dps 2560%, Fire-5 +mimic 2.5%)
+* Odile (Water-5 +gold 320%)
+* Sashimi (Fire-6 +gold 640%, Earth-6 Treats, Splashing Cash, and More Treats +1500%)
+* Tiern (Water-6 +dps 1280%, Air-6 +dps 1280%, Fire-3 Druidic Patterns +45%)
 
 **Requires DPS e851.  DPS: e1100 dps, e158%, Lingering Buffs +0% DPS, +0% spawn speed, +0% gold.  Mission Adrenaline 0% 8.93e14 Idols**
 
