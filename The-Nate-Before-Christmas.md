@@ -1,17 +1,19 @@
 # **The Nate Before Christmas**
 
-## DPS: e953, Gold: e82%
+## **FREE PLAY FARMING**
 
-Puddles on Mindy, Alacr, Dr. A, Langl, Hildr, Imani, Evane
+**DPS: e1830, Gold: e420%**
+
+e420% Gold is without Odile Farming.
 
 ```
-                  Adina                      
-                           Evane
-Ana G             Hildr             Twins    
-         Jiaol             Imani             Dr. A
-Arenv             Tiern             Langl
-                           Alacr
-                  Mindy
+                  Jiaol
+                           Odile
+Imani             Alacr             Karen    
+         Hildr             Mogra             Mindy
+Santa             Kanga             Mycal
+                           Langl
+                  Sashi
 ```
 
 ## T7 - My Snowman and Me
