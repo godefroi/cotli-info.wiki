@@ -18,7 +18,7 @@ Arenv             Tiern             Langl
 
 Every non-boss area is supposed to have a hot chocolate monster that contributes to a counter when killed.  
 
-**BE CAREFUL!!!**  It appears that Phase Skipping can screw with this as you may complete the area and begin transitioning before it counts the kill!  I should have had an unfrozen slot when I reached area 110.  I didn't.  I had to get to area 135!  I verified the counter increments, but it is delayed and consistent if I manually progress.  2nd slot became available at area 245.
+**BE CAREFUL!!!**  It appears that Phase Skipping or completion of the area objective too quickly can screw with this.  It would seem that completion of the area prior to killing the hot chocolate monster prevents the kill counting.  NO SPEED RUNNING.  I should have had an unfrozen slot when I reached area 110.  I didn't.  I had to get to area 135!  I verified the counter increments, but it is delayed and consistent if I manually progress.  2nd slot became available at area 245.  Later I messed with Super-Casey and started missing kills every other area.
 
 Ran Odile and a formation of misfits up through until a slot unfroze at 135...should have been 110.  
 
@@ -34,32 +34,29 @@ XXXXX             Kaine             P Sal
                   Willy
 ```
 
-I then placed Mindy in the unfrozen slot and she was able to Mimic Langley and Karen so I put a bunch of people in to get Quad Loop of Death for Odile going.  Then ground to the next unfrozen slot.
+I then placed a bunch of people in around Odile to get Quad Loop of Death for Odile going.  Then ground through with Odile as main DPS.
+
+The slot opening schedule looks to be:
 
 ```
-                  XXXXX                      
-                           Karen
-Alacr             XXXXX             Mindy    
-         Odile             Langl             XXXXX
-Santa             Dr. A             XXXXX
+                  7
                            XXXXX
+XXXXX             XXXXX             1    
+         Odile             2                 6
+8                 5                 3
+                           4
                   XXXXX
 ```
 
-The spot that opened up at area 245 (should have been 220) was Langley.
-
-I got impatient at area 327 and pressed the arrow key too soon so I lost a tick.  :(
-
-Next slot opened at area 256 thanks to my blunder.
+Due to the bug in counting kills, I ended up finishing area 900 with the following formation having only unlocked 7 areas instead of 8 where Imani and Santa are there solely for Odile to have Quad Loop of Death active.  I completed area 900 49 kills toward next slot being unfrozen with e1105 DPS and Odile max level at 15425. 
 
 ```
-                  XXXXX                      
-                           Karen
-Alacr             XXXXX             Mindy    
-         Odile             Langl             XXXXX
-Santa             Mycal             Karen
-                           Dr. A
+                  Mogra
+                           XXXXX
+Imani             XXXXX             Kanga
+         Odile             Hildr                 Dr. A
+Santa             Sashi                 Twins
+                           Alacr
                   XXXXX
 ```
-
 
