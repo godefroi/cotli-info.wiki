@@ -54,7 +54,7 @@ Due to the bug in counting kills, I ended up finishing area 900 with the followi
                   Mogra
                            XXXXX
 Imani             XXXXX             Kanga
-         Odile             Hildr                 Dr. A
+         Odile             Hildr             Dr. A
 Santa             Sashi             Twins
                            Alacr
                   XXXXX
