@@ -1,10 +1,10 @@
 # **Princess's Pool Party**
 
-## DPS: e1098
+## DPS: e1880 - no Odile Farming
 
 ```
-Mindy             Evane
-Tiern    Hildr    Alacr     Mildr     Arenv     Jiaol
-Adina    Imani    Twins     Katie     Ana G
-                  Langl
+Jiaol             Sashi
+Odile    Alacr    Imani     Santa     Mogra     Kanga
+Tiern    Langl    Karen     XXXXX     Hildr
+                  Mindy
 ```
