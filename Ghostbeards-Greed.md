@@ -165,3 +165,19 @@ Dr. A             Gemth             Evane
 ### The Wellerman: Area 1200 and 700 EP
 
 Animal tagged Crusaders cannot be used.  Alivebeard randomly spawns, living at least 1.5 seconds.  Alivebeard has a projectile attack.  Only Crusaders with 700 or more personal EP can be used.  Crusaders' level and upgrade costs are increased.  Every non-boss area is now one of "collect 75 tea crates", "collect 75 sugar sacks", or "collect 1 rum cask".
+
+**Requires DPS e677 (e643 with Oona): e655 dps, e48%, Lingering Buffs +50% spawn speed, 5.77e11 Idols**
+
+Jiaolong Max Level: 
+
+Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (56), Olympian Training (37).
+
+Runes: Adina (Air-6 +dps 3.68e4%, Earth-6 +dps 3.68e4%, Water-5 +Paragons 5e5%), Alacr (Fire-5 +dps 640%, Water-6 +gold 640%, Soul-7 +6000% Summon Scamp and Scoundrel), Twins (Earth-6 +dps 2.5e4%, Soul-6 +gold 1.25e4%, Air-6 +250% Power of Two), Imani (Water-6 +dps 1280%, Air-6 +dps 1280%), Jiaol (Earth-8 +dps 3.65e5%, Soul-8 +dps 3.65e5%, Fire-7 +level 1750, Air-8 +350% Eternal Waterfall), Kaala Rigel, Karen (Water-8 +350% Center of the Universe), Langl (Fire-6 +dps 2.5e4%, Water-6 +gold 1.25e4%, Soul-7 +gold 1e6%), Marzi, Mindy (Air-7 +dps 1.79e4%, Fire-6 =3% Mimic), Odile (Fire-6 +dps 1280%, Water-6 +gold 640%, Soul-7 +35% Quad Loop of Death), Santa (Water-5 +dps 640%, Air-6 +gold 640%, Fire-6 +3000 Expensive Toys), Tiern (Water-6 +dps 3.68e4%, Air-6 +dps 3.68e4%, Fire-6 +250% Druidic Patterns)
+
+```
+Imani L11L7L1                  Jiaol L1L1L6                  Mindy L8L9L1
+                Alacr L8L8L7                  Langl L7L7L7   
+Odile L7L1L1                   Tiern L7L7L7                  Karen L5L4L7
+                Marzi L1L6L1                  Twins L8L7L8
+Santa L8L7L1                   Adina L1L1L7                  Kaala L1L1L1
+```
