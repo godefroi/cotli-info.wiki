@@ -166,9 +166,9 @@ Dr. A             Gemth             Evane
 
 Animal tagged Crusaders cannot be used.  Alivebeard randomly spawns, living at least 1.5 seconds.  Alivebeard has a projectile attack.  Only Crusaders with 700 or more personal EP can be used.  Crusaders' level and upgrade costs are increased.  Every non-boss area is now one of "collect 75 tea crates", "collect 75 sugar sacks", or "collect 1 rum cask".
 
-**Requires DPS e677 (e643 with Oona): e655 dps, e48%, Lingering Buffs +50% spawn speed, 5.77e11 Idols**
+**Requires DPS ???: Reached area 1851 with e1488 dps, e143% gold, 1.25e18 Idols**
 
-Jiaolong Max Level: 
+Jiaolong Max Level: 17225
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (56), Olympian Training (37).
 
