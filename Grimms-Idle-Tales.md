@@ -81,3 +81,28 @@ Hildr L6BB                      Langl L5BL5         Arenv  L6L5L6
 `Tiernan, Arenvarr | Mindy, Alacrity, Evanescent | Leerion, Almquist | X | Kaine, Jiaolong | Gloria`
 
 `Oona, Hildr | Arenvarr, Xyg, Mindy | Langley, Crow | X | RoboRabbit, Mogra | Gloria`
+
+
+## **T5**
+
+### The Writing Desk
+
+Supernatural tagged Crusaders cannot be used.  Only Crusaders with 750 or more personal EP can be used.  A raven occupies a random slot in the formation and rotates every 100 areas.  Writing desk monsters randomly spawn.  For every desk killed, the raven buffs adjacent Crusaders by 100%, stacking additively.
+
+Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (22).
+
+Runes: Alacr (Water-5 +gold 320%), Arenv (Fire-5 +gold 320%), Carmen and Petunia (Soul-5 +gold 320%), Crow (Earth-4 +dps 320%), 
+       Dr. A (Soul-6 +gold 640%), Gloria (), Hildr (Fire-5 +dps 640%, Water-6 +gold 640%), Imani (Air-4 +dps 320%), Jiaolong (Earth-6 +dps 3200%, Soul-6 +dps 3200%, Fire-6 +level 1500)
+       Langely (Water-5 +gold 320%), Mindy (Air-6 +dps 1280%), Oona (Soul-5 +dps 1600%, Fire-3 +dps 400%, Water-5 +level 1250)
+
+**Requires DPS e738 (less with Oona): e752 dps, e54%, Lingering Buffs +45% spawn speed, Mission Adrenaline 7500% 1.37e14 Idols**
+
+Jiaolong Max Level: 
+
+```
+         Sashi
+Sashi             Odile             Hildr  
+         Alacr             Langl             Karen
+Jiaol             Tiern             Mindy
+         Imani    
+```
