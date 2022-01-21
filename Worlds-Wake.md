@@ -2,7 +2,7 @@
 
 ## **Free Play Farming**
 
-### DPS: e2190, Gold: e575%**
+### DPS: e2190, Gold: e601%, Area: 11330
 
 ```
 Kanga
