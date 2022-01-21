@@ -2,12 +2,12 @@
 
 ## **Free Play Farming**
 
-### DPS: e1248, Gold: e226%**
+### DPS: e2190, Gold: e575%**
 
 ```
-Imani
+Kanga
          Sashi
-Twins             Karen
+Mogra             Karen
          Alacr             Mindy
 Hildr             Langl
          Odile
