@@ -16,7 +16,13 @@ Hildr             Sashi              Mindy
 
 ### Zero DPS Farm Odile Charges (SAVED FORMATION 5)
 
-Not Done Yet
+```
+                  Jiaol
+         Hildr             Mogra
+Agent             Dr. E              Sashi
+         Odile             XXXXX
+                  Mindy
+```
 
 
 
