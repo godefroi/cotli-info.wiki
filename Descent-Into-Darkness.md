@@ -2,16 +2,16 @@
 
 ## **Free Play Farming**
 
-### DPS: e894, Gold: e87%
+### DPS: e2190, Gold: e588%
 
 This was without having stacked Bruno or Odile so there is some room to experiment.
 
 ```
                   Jiaol
-         Imani             Karen
-Hildr             Sashi              Mindy
-         Santa             Langl
-                  Odile
+         Odile             Karen
+Hildr             Kanga              Mindy
+         Mogra             Langl
+                  Sashi
 ```
 
 ### Zero DPS Farm Odile Charges (SAVED FORMATION 5)
