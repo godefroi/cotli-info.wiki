@@ -2,7 +2,7 @@
 
 ## **Free Play Farming**
 
-### DPS: e2190, Gold: e588%
+### DPS: e2240, Gold: e724%, Area: 11584
 
 This was without having stacked Bruno or Odile so there is some room to experiment.
 
