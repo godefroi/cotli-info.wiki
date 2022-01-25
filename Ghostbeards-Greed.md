@@ -2,14 +2,14 @@
 
 ## **Free Play Farming**
 
-### DPS: e1820, Gold: e973%
+### DPS: e2260, Gold: e664% (no Odile farming), Area: 11690
 
 ```
 Mogra             Jiaol             Mindy
          Hildr             Langl
 Odile             Alacr             Karen
          Imani             Tiern
-Santa             Sashi             Dr. A
+Santa             Sashi             Kanga
 ```
 
 
