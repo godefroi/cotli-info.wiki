@@ -2,14 +2,14 @@
 
 ## **Free Play Farming**
 
-### DPS: e1317-1390 (e1390 with gold-o-rama), Gold: e185%
+### DPS: e2280, Gold: e602% (no Odile farming), Area: 11795
 
 ```
          Sashi
-Santa             Odile             Hildr  
-         Alacr             Langl             Karen
-Jiaol             Tiern             Mindy
-         Imani
+Mogra             Alacr             Karen  
+         Kanga             Tiern             Mindy
+Jiaol             Odile             Langl
+         Hildr
 ```
 
 
