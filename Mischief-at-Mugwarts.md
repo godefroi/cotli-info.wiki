@@ -69,3 +69,27 @@ Ilsa EEE    Kris BBE                    Tiern L7L7L7                   Dr. A L7L
                         Crow L6BB                       XXXXX
                                         Mindy L7L7L1                   Oona L6BL6
 ```
+
+## **T5**
+
+### Crest of Manci: Area 1275 and 800 EP
+
+Magical tagged Crusaders cannot be used.  Bog Mother randomly spawns, living for at least 1.5 seconds.  Can only be killed by projectile damage.  Only Crusaders with 800 or more personal EP can be used.  All bosses are now the famed wizard Manci, who has nine lives and a projectile attack.  All boss areas require killing the boss 9 times.
+
+**DPS: e1578, Gold: e166%, Area: 1453, 1.32e19 idols**
+
+Jiaolong Max Level: 17775
+
+Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (65), Olympian Training (50).
+
+Puddles on all but Santa and Jiaol.
+
+Special Runes: [ Alacr: 7, Hildr: 8, Jiaol: 8, Kanga: 6, Karen: 8, Langl: 7, Mindy: 6, Mogra: 8, Santa: 6, Sashi: 8 ]
+
+```
+                                                Mogra L1L7L8                     Jiaol L8L8L8
+                                Alacr L8L8L7                     Sashi L8L8L8
+Santa L8L7L1    Agent L6L7L1                    Mycall L7L7L7                    Karen L5L4L7
+                                Hildr L7L8L7                     Langl L7L7L7
+                                                Kanga L7L7L7                     Mindy L8L9L1
+```
