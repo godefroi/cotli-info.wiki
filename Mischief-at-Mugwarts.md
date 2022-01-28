@@ -2,14 +2,14 @@
 
 ## **Free Play Farming**
 
-### DPS: e1770, Gold: e961%
+### DPS: e2280, Gold: e626% (no Odile farming), Area: 11794
 
-Charge Odile.
+Charge Odile if needed.
 
 ```
-                           Sashi             Imani
+                           Sashi             Kanga
                   Alacr             Tiern
-Mogra    Santa             Jiaol             Karen
+Mogra    Imani             Jiaol             Karen
                   Odile             Langl
                            Hildr             Mindy
 ```
