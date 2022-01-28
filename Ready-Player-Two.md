@@ -79,3 +79,22 @@ Natal L7EL7                                                    Odile BBB
                Langl L7L7L7                   Karen L5L4L1
 Euodia L6BB                    Mindy L7L7L1                    Thali L5L5L6
 ```
+
+
+## **T5**
+
+### No Items, Fox Only, Final Destination
+
+For some reason, Mindy and Karen survive the Fox wipe.
+
+Made it to Area 681 with e598 dps, e63% gold and the following formation.
+
+```
+                  Mogra
+         Xygal              Sashi
+Mitsu                                Oona
+         XXXXX              Shir
+Siren                                Karen
+         Kanga              Langl
+Xochi             Crow               Mindy
+```
