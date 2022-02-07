@@ -12,7 +12,7 @@ Jiaol             Alacr             Imani
                       
 Hildr             Twins             Santa
          Odile             Sashi
-		          Mogra
+		  Mogra
 ```
 
 ## Gold For Setting Up Area 5 (SAVED FORMATION 4)
@@ -25,7 +25,7 @@ Imani             Alacr             Twins
                       
 Santa             Jiaol             Mogra
          Odile             Sashi
-		          Hildr
+		  Hildr
 ```
 
 ## Zero DPS Farm Odile Charges (SAVED FORMATION 5)
@@ -38,5 +38,5 @@ XXXXX             Dr. E             XXXXX
                       
 XXXXX             Alacr             XXXXX
          Odile             XXXXX
-		          Mindy
+		  Mindy
 ```
