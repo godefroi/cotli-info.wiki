@@ -1,14 +1,14 @@
 # **Making Waves**
 
-Season 5
+Season 6
 
-## DPS: e4870, Gold: e1037%
+## DPS: e8031, Gold: e2094%
 
 ```
                                                Hildr
 Adina
          Odile                                 Imani
-Mogra             Santa             Twins
+Mogra             Santa             Kanga
          Alacr             Mildr               Jiaol
 Tiern             Karen             Sashi
          Langl
