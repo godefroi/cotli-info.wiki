@@ -1,18 +1,18 @@
 # **Achieve Flight**
 
-Season 5
+Season 6
 
-## DPS: e4735, Gold: e1220%
+## DPS: e7701, Gold: e2064%
 
 ```
          Adina             Mindy
                   Langl                  
          Tiern             Karen
-Jiaol             Alacr             Imani    
+Jiaol             Mogra             Imani    
                       
-Hildr             Twins             Santa
+Hildr             Alacr             Santa
          Odile             Sashi
-		  Mogra
+		  Kanga
 ```
 
 ## Gold For Setting Up Area 5 (SAVED FORMATION 4)
