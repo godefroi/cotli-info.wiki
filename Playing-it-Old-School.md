@@ -37,10 +37,10 @@ Sashi            Alacr             Langl
 * Desyncing Odile and Mindy's Hippos by disabling/enabling Hippos on Odile can also increase efficiency as does having Dros in the formation.
 
 ```
-                                    Griz
-         Sashi             Zuzce              Dros
-Jiaol             Hildr             Euodi
-         Dr. E             Agent              XXXXX
-XXXXX             Odile             Alacr
+Jiaol                              XXXXX
+         Dr. E            Mogra             XXXXX
+Alacr            Sashi             XXXXX
+         Hildr            Agent             XXXXX
+Odile            XXXXX             XXXXX
          Mindy
 ```
