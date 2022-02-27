@@ -2,13 +2,13 @@
 
 Season 5
 
-## DPS: e5324, Gold: e1237%
+## DPS: e7929, Gold: e2086%
 
 ```
 Santa             Mogra
 
 Sashi             Tiern             Hildr
-         Alacr             Twins
+         Alacr             Kanga
 Imani             Adina             Karen
          Odile             Langl
                   Jiaol             Mindy
