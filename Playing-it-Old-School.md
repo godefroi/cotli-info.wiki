@@ -20,12 +20,12 @@ Sashi             Alacr             Langl
 ## Gold For Setting Up Area 5 (SAVED FORMATION 4)
 
 ```
-                                   RR
-         Odile            Dr. A             Sashi
-Santa            Ana G             Karen
-         Griz             Alacr             Mindy
-Thali            43G1S             Langl
-         Kaine
+Jiaol                              Kanga
+         Odile            Adina             XXXXX
+Imani            Mogra             Karen
+         Hildr            Tiern             Mindy
+Sashi            Alacr             Langl
+         Audre
 ```
 
 
