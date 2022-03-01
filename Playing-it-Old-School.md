@@ -1,18 +1,18 @@
 # **Playing it Old School**
 
-Season 5
+Season 6
 
 ## DPS: e3506, Gold: e781%
 
-Depends on puddle placement, but goal is to propagate everything.  Charge Odile first, then shift to this formation.  Trick is all effects that do not target Karen get picked up by Center of the Universe which Mindy mimics.  This includes Expensive Toys, HIldr buffs, Imani Belt, Tiernan buffs, Odile and Adina Buffs, etc.   Mindy passes this back to Langley because she herself is mimicing Langleys Flip the Switch ability.  This propagates back to Tiernan who then propagates everything to Sashimi and Jiaolong as well.
+Depends on puddle placement, but goal is to propagate everything.  Charge Odile first, then shift to this formation.
 
 ```
-                                    Mildr
-         Hildr             Adina             X
-Jiaol             Odile             Karen
-         Santa             Tiern             Mindy
-Sashi             Alacr             Langl
-         Imani
+Jiaol                              Hildr
+         Odile            Adina             XXXXX
+Imani            Mogra             Karen
+         Alacr            Tiern             Mindy
+Sashi            Kanga             Langl
+         Audre
 ```
 
 
