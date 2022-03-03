@@ -2,7 +2,7 @@
 
 Season 6
 
-## DPS: e7740, Gold: e2026%
+## DPS: e8491, Gold: e2249%
 
 Depends on puddle placement, but goal is to propagate everything.  Charge Odile first, then shift to this formation.
 
