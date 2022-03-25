@@ -1,15 +1,15 @@
 # **Jungle Journey**
 
-Season 5
+Season 6
 
-## DPS: e3900, Gold: e808%
+## DPS: e8994, Gold: e2302%
 
 ```
 Adina             Sashi
-         Twins             Odile
-Jiaol             Santa             Imani
+         Mildr             Imani
+Odile             Santa             Jiaol
          Alacr             Hildr
-Mildr             Karen             Mogra
+Kanga             Karen             Mogra
          Langl
 Tiern             Mindy
 ```
