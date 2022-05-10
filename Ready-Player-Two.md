@@ -98,3 +98,33 @@ Siren                                Karen
          Kanga              Langl
 Xochi             Crow               Mindy
 ```
+
+
+### For Whom the Bell Tolls
+
+Superhero tagged crusaders can't be used.  Only crusaders with 850 or more personal EP can be used.  Every crusaders is an island actually.  Crusaders only provide DPS and upgrades if not adjacent to any other crusaders.  A bell occupies a spot in the formation.  It tolls every 10 seconds and kills a random crusader.
+
+Strategy is to charge Mogra and use speedsters to try and limit the number of deaths.  When Mogra is killed, must go back to insta-kill level to charge again before proceeding.
+
+Cotli says e1010 should be enough.  Ended up having e1266 DPS.
+
+Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (74), Olympian Training (62).
+
+Runes: Euodia(), President Billy(), Zuczek(), Xochitl(), Morrigan(), Imani(Water-8 +dps 5120%, Air-8 +dps 5120%)
+       Mogra(Water-8 +dps 5120%, Air-8 +gold 2560%, Fire-10 Ring Leader +1e17%)
+
+**Requires DPS e1007-1010**
+
+**Ended up with  --  DPS: e1266, Gold: e52%, 1.03e20 Idols**
+
+Morrigan Max Level: 17575
+
+```
+                               Xochi EL1L1
+               XXXXX                          XXXXX
+Euodi L6EL1                                                    Morri L6EL7
+               XXXXX                          Imani
+XXXXX                                                          XXXXX
+               XXXXX                          XXXXX
+Billy EEE                      Zucze L1L1L1                    Mogra L1L7L8
+```
