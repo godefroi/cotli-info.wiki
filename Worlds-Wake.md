@@ -63,7 +63,16 @@ Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Mont
 
 Puddles on Jiaolong, Tiernan, Hildr.
 
-Special Runes: [ Adina: 5, Alacr: 7, Hildr: 7, Jiaol: 8, Karen: 8, Mogra: 8, Sashi: 8, Tiern: 6 ]
+Runes: 
+
+* Adina (Water-5 +Paragons 1e5%)
+* Alacr (Soul-7 +Scamp and Scoundrel 6400%)
+* Hildr (Soul-7 +Mead Powered 35%)
+* Jiaol (Air-8 +Eternal Waterfall ??)
+* Karen (Water-8 +CoU ??)
+* Mogra (Fire-8 +Ring Leader ??)
+* Sashi (Earth-8 +Treats, Splashing Cash, and More Treats ??)
+* Tiern (Fire-6 +Druidic Patterns ??)
 
 ```
 Tiern L7L7L7
