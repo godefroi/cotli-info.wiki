@@ -74,12 +74,12 @@ Runes:
 
 * Alacr (Soul-7 +Scamp and Scoundrel 6400%)
 * Hildr (Soul-7 +Mead Powered 35%)
-* Jiaol (Air-8 +Eternal Waterfall ??)
+* Jiaol (Air-8 +Eternal Waterfall 350%)
 * Mindy (Fire-6 +Mimic 3.0%)
-* Mogra (Fire-8 +Ring Leader ??)
+* Mogra (Fire-8 +Ring Leader 1e13%)
 * Odile (Soul-6 +Quad Loop of Death 30%)
 * Santa (Fire-6 +Expensive Toys 5000%)
-* Sashi (Earth-8 +Treats, Splashing Cash, and More Treats ??)
+* Sashi (Earth-8 +Treats, Splashing Cash, and More Treats 9000%)
 
 Puddles on Mogra, Imani, Sashi, Hildr
 
