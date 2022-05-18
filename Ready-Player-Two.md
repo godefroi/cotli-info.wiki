@@ -58,9 +58,16 @@ Ended up having only e812 DPS and set to run with taskmaster on auto-progress ov
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (30).
 
-Runes: Agent(), Natal(), Euodia(), Carmen and Petunia (Soul-6 +gold 640%), Langl (Water-6 +gold 640%), Queen(), Mindy (Air-7 +dps 2560%, Fire-5 +mimic 2.5%),
-       Imani (Air-5 +dps 640%), Kaine(), Karen (Water-3 +CoU 45%), Death (Earth-6 +dps 3200%, Soul-6 +dps 3200%, Fire-5 +level 1250),
-       Odile (Water-3 +gold 80%, Thali (Water-4 +Lightning Ore 5e4%)
+Runes: 
+
+* Death (Earth-6 +dps 3200%, Soul-6 +dps 3200%, Fire-5 +level 1250)
+* Imani (Air-5 +dps 640%)
+* Karen (Water-3 +CoU 45%)
+* Langl (Water-6 +gold 640%)
+* Mindy (Air-7 +dps 2560%, Fire-5 +mimic 2.5%),
+* Odile (Water-3 +gold 80%)
+* Thali (Water-4 +Lightning Ore 5e4%)
+* Twins (Soul-6 +gold 640%)
 
 **Requires DPS e810-e815**
 
@@ -110,8 +117,10 @@ Cotli says e1010 should be enough.  Ended up having e1266 DPS.
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (74), Olympian Training (62).
 
-Runes: Euodia(), President Billy(), Zuczek(), Xochitl(), Morrigan(), Imani(Water-8 +dps 5120%, Air-8 +dps 5120%)
-       Mogra(Water-8 +dps 5120%, Air-8 +gold 2560%, Fire-10 Ring Leader +1e17%)
+Runes: 
+
+* Imani (Water-8 +dps 5120%, Air-8 +dps 5120%)
+* Mogra(Water-8 +dps 5120%, Air-8 +gold 2560%, Fire-10 Ring Leader +1e17%)
 
 **Requires DPS e1007-1010**
 
