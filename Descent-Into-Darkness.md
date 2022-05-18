@@ -38,8 +38,15 @@ Jiaolong Max Level: 13500
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (87).
 
-Runes: Jiaolong (Fire-5 +lvl 1250), Adina (Air-4 +dps 320%), Arenv (Fire-4 +gold 160%), Dr. A (Soul-2 +gold 40%), HIldr (Water-5 +gold 320%),
-       Mindy (Air-4 +dps 320%), Tiern (Water-2 +dps 80%)
+Runes: 
+
+* Adina (Air-4 +dps 320%)
+* Arenv (Fire-4 +gold 160%)
+* Dr. A (Soul-2 +gold 40%)
+* Hildr (Water-5 +gold 320%)
+* Jiaolong (Fire-5 +lvl 1250)
+* Mindy (Air-4 +dps 320%)
+* Tiern (Water-2 +dps 80%)
 
 Puddles on Jiaolong, Mindy, Tiernan, Adina.  DPS depends on Mimic.  (Hildr, Dr. A) = e608.  (Tiern, Dr. A) = e629.  (Tiern, Hildr) = e639.
 
@@ -63,7 +70,16 @@ Jiaolong Max Level: 16475
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (43), Olympian Training (20).
 
-Special Runes: [ Alacr: 7, Hildr: 7, Jiaol: 8, Mindy: 6, Mogra: 8, Odile: 6, RoboSanta: 6, Sashi: 8 ]
+Runes:
+
+* Alacr (Soul-7 +Scamp and Scoundrel 6400%)
+* Hildr (Soul-7 +Mead Powered 35%)
+* Jiaol (Air-8 +Eternal Waterfall ??)
+* Mindy (Fire-6 +Mimic 3.0%)
+* Mogra (Fire-8 +Ring Leader ??)
+* Odile (Soul-6 +Quad Loop of Death 30%)
+* Santa (Fire-6 +Expensive Toys 5000%)
+* Sashi (Earth-8 +Treats, Splashing Cash, and More Treats ??)
 
 Puddles on Mogra, Imani, Sashi, Hildr
 
