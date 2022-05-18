@@ -51,9 +51,20 @@ Oona Max Level: 13700
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (96).
 
-Runes: Adina (Air-5 +dps 640%, Earth-2 +dps 80%), Alacr (Water-3 +gold 80%), Arenv (Fire-5 +gold 320%), Cindy (Soul-3 +dps 160%), Crow (Earth-4 +dps 320%), 
-       Dr. A (Soul-5 +gold 320%), HIldr (Fire-4 +dps 320%, Water-5 +gold 320%), Ichtaca (Water-3 +gold 180%), Katie (Water-2 +gold 40%), Mogra (Air-4 +gold 160%),
-       Oona (Soul-4 +dps 800%, Fire-3 +dps 400%, Water-5 +level 1250), Tiern (Water-3 +dps 160%)
+Runes:
+
+* Adina (Air-5 +dps 640%, Earth-2 +dps 80%)
+* Alacr (Water-3 +gold 80%)
+* Arenv (Fire-5 +gold 320%)
+* Cindy (Soul-3 +dps 160%)
+* Crow (Earth-4 +dps 320%) 
+* Dr. A (Soul-5 +gold 320%)
+* Hildr (Fire-4 +dps 320%, Water-5 +gold 320%)
+* Ichtaca (Water-3 +gold 180%)
+* Katie (Water-2 +gold 40%)
+* Mogra (Air-4 +gold 160%)
+* Oona (Soul-4 +dps 800%, Fire-3 +dps 400%, Water-5 +level 1250)
+* Tiern (Water-3 +dps 160%)
 
 ```
 Griz  EBB                    Adina L1L1L6                Oona  L6BL6
@@ -172,7 +183,19 @@ Jiaolong Max Level: 17225
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (56), Olympian Training (37).
 
-Runes: Adina (Air-6 +dps 3.68e4%, Earth-6 +dps 3.68e4%, Water-5 +Paragons 5e5%), Alacr (Fire-5 +dps 640%, Water-6 +gold 640%, Soul-7 +6000% Summon Scamp and Scoundrel), Twins (Earth-6 +dps 2.5e4%, Soul-6 +gold 1.25e4%, Air-6 +250% Power of Two), Imani (Water-6 +dps 1280%, Air-6 +dps 1280%), Jiaol (Earth-8 +dps 3.65e5%, Soul-8 +dps 3.65e5%, Fire-7 +level 1750, Air-8 +350% Eternal Waterfall), Kaala Rigel, Karen (Water-8 +350% Center of the Universe), Langl (Fire-6 +dps 2.5e4%, Water-6 +gold 1.25e4%, Soul-7 +gold 1e6%), Marzi, Mindy (Air-7 +dps 1.79e4%, Fire-6 =3% Mimic), Odile (Fire-6 +dps 1280%, Water-6 +gold 640%, Soul-7 +35% Quad Loop of Death), Santa (Water-5 +dps 640%, Air-6 +gold 640%, Fire-6 +3000 Expensive Toys), Tiern (Water-6 +dps 3.68e4%, Air-6 +dps 3.68e4%, Fire-6 +250% Druidic Patterns)
+Runes: 
+
+* Adina (Air-6 +dps 3.68e4%, Earth-6 +dps 3.68e4%, Water-5 +Paragons 5e5%)
+* Alacr (Fire-5 +dps 640%, Water-6 +gold 640%, Soul-7 +6000% Summon Scamp and Scoundrel)
+* Twins (Earth-6 +dps 2.5e4%, Soul-6 +gold 1.25e4%, Air-6 +250% Power of Two)
+* Imani (Water-6 +dps 1280%, Air-6 +dps 1280%)
+* Jiaol (Earth-8 +dps 3.65e5%, Soul-8 +dps 3.65e5%, Fire-7 +level 1750, Air-8 +350% Eternal Waterfall)
+* Karen (Water-8 +350% Center of the Universe)
+* Langl (Fire-6 +dps 2.5e4%, Water-6 +gold 1.25e4%, Soul-7 +gold 1e6%)
+* Mindy (Air-7 +dps 1.79e4%, Fire-6 =3% Mimic)
+* Odile (Fire-6 +dps 1280%, Water-6 +gold 640%, Soul-7 +35% Quad Loop of Death)
+* Santa (Water-5 +dps 640%, Air-6 +gold 640%, Fire-6 +3000 Expensive Toys)
+* Tiern (Water-6 +dps 3.68e4%, Air-6 +dps 3.68e4%, Fire-6 +250% Druidic Patterns)
 
 ```
 Imani L11L7L1                  Jiaol L1L1L6                  Mindy L8L9L1
