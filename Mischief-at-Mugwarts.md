@@ -54,9 +54,17 @@ Boss areas don't appear to generate Crawly Friends, so have to have it built up 
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (30).
 
-Runes: Adina (Air-5 +dps 640%, Earth-5 +dps 640%), Ana G (Air-4 +dps 320%, Earth-6 +gold 640%), Carmen and Petunia (Soul-6 +gold 640%), Crow (Earth-4 +dps 320%), 
-       Dr. A (Soul-6 +gold 640%), Hildr (Fire-5 +dps 640%, Water-6 +gold 640%), Ilsa (), Kris (), Mindy (Air-7 +dps 2560%), 
-       Oona (Soul-5 +dps 1600%, Fire-5 +dps 1600%, Water-5 +level 1250), Tiernan (Water-5 +dps 640%, Air-5 +dps 640%)
+Runes: 
+
+* Adina (Air-5 +dps 640%, Earth-5 +dps 640%)
+* Ana G (Air-4 +dps 320%, Earth-6 +gold 640%)
+* Crow (Earth-4 +dps 320%)
+* Dr. A (Soul-6 +gold 640%)
+* Hildr (Fire-5 +dps 640%, Water-6 +gold 640%)
+* Mindy (Air-7 +dps 2560%)
+* Oona (Soul-5 +dps 1600%, Fire-5 +dps 1600%, Water-5 +level 1250)
+* Tiern (Water-5 +dps 640%, Air-5 +dps 640%)
+* Twins (Soul-6 +gold 640%)
 
 **Requires DPS e784 (e737 with Oona): e777 dps, e40%, Lingering Buffs +1450% spawn speed, +950% gold.  Mission Adrenaline 7500% 4.74e14 Idols**
 
@@ -84,7 +92,18 @@ Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Mont
 
 Puddles on all but Santa and Jiaol.
 
-Special Runes: [ Alacr: 7, Hildr: 8, Jiaol: 8, Kanga: 6, Karen: 8, Langl: 7, Mindy: 6, Mogra: 8, Santa: 6, Sashi: 8 ]
+Runes: 
+
+* Alacr (Soul-7 +Scamp and Scoundrel 6400%)
+* Hildr (Soul-8 +Mead Powered 40%)
+* Jiaol (Air-8 +Eternal Waterfall 350%)
+* Kanga (Soul-6 +Button Bling 6%)
+* Karen (Water-8 +CoU 350%)
+* Langl (Soul-7 +gold 1e6%)
+* Mindy (Fire-6 +Mimic 3.0%)
+* Mogra (Fire-8 +1e13% Ring Leader)
+* Santa (Fire-6 +3000 Expensive Toys)
+* Sashi (Earth-8 +Treats, Splashing Cash, More Treats 9000%)
 
 ```
                                                 Mogra L1L7L8                     Jiaol L8L8L8
