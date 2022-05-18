@@ -68,11 +68,11 @@ Runes:
 * Adina (Water-5 +Paragons 1e5%)
 * Alacr (Soul-7 +Scamp and Scoundrel 6400%)
 * Hildr (Soul-7 +Mead Powered 35%)
-* Jiaol (Air-8 +Eternal Waterfall ??)
-* Karen (Water-8 +CoU ??)
-* Mogra (Fire-8 +Ring Leader ??)
-* Sashi (Earth-8 +Treats, Splashing Cash, and More Treats ??)
-* Tiern (Fire-6 +Druidic Patterns ??)
+* Jiaol (Air-8 +Eternal Waterfall 350%)
+* Karen (Water-8 +CoU 350%)
+* Mogra (Fire-8 +Ring Leader 1e13%)
+* Sashi (Earth-8 +Treats, Splashing Cash, and More Treats 9000%)
+* Tiern (Fire-6 +Druidic Patterns 250%)
 
 ```
 Tiern L7L7L7
