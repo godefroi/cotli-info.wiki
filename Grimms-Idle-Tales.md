@@ -45,9 +45,19 @@ X             Odile             Sashi
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (22).
 
-Runes: Alacr (Water-5 +gold 320%), Arenv (Fire-5 +gold 320%), Carmen and Petunia (Soul-5 +gold 320%), Crow (Earth-4 +dps 320%), 
-       Dr. A (Soul-6 +gold 640%), Gloria (), Hildr (Fire-5 +dps 640%, Water-6 +gold 640%), Imani (Air-4 +dps 320%), Jiaolong (Earth-6 +dps 3200%, Soul-6 +dps 3200%, Fire-6 +level 1500)
-       Langely (Water-5 +gold 320%), Mindy (Air-6 +dps 1280%), Oona (Soul-5 +dps 1600%, Fire-3 +dps 400%, Water-5 +level 1250)
+Runes: 
+
+* Alacr (Water-5 +gold 320%)
+* Arenv (Fire-5 +gold 320%)
+* Crow (Earth-4 +dps 320%)
+* Dr. A (Soul-6 +gold 640%)
+* Hildr (Fire-5 +dps 640%, Water-6 +gold 640%)
+* Imani (Air-4 +dps 320%)
+* Jiaol (Earth-6 +dps 3200%, Soul-6 +dps 3200%, Fire-6 +level 1500)
+* Langl (Water-5 +gold 320%)
+* Mindy (Air-6 +dps 1280%)
+* Oona (Soul-5 +dps 1600%, Fire-3 +dps 400%, Water-5 +level 1250)
+* Twins (Soul-5 +gold 320%)
 
 **Requires DPS e738 (less with Oona): e752 dps, e54%, Lingering Buffs +45% spawn speed, Mission Adrenaline 7500% 1.37e14 Idols**
 
@@ -105,7 +115,16 @@ Areas 1201-1300, Raven is in column 3 row 1.
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (57), Olympian Training (37).
 
-Runes: Ana G (Air-5 +dps 640%, Earth-6 +gold 640%, Water-5 +1200% Treasure Hunter), Carmen and Petunia (Earth-6 +dps 1280%, Soul-6 +gold 640%, Air-6 +250% Power of Two), Dr. A (Earth-6 +dps 1280%, Soul-6 +gold 640%, Air-5 +1200% Wisdom Extraction and Gold Fillings), Jiaolong (Earth-8 +dps 1.28e4%, Soul-8 +dps 1.28e4%, Fire-7 +level 1750, Air-8 +350% Eternal Waterfall), Langley (Fire-6 +dps 1280%, Water-6 +gold 640%, Soul-7 +gold 1e6%), Mogra (Water-6 +dps 1280%, Air-6 +gold 640%, Fire-8 +1e13% Ring Leader), Mycall (), Regent Sawtooth (), Santa (Water-5 +dps 640%, Air-6 +gold 640%, Fire-6 +3000% Expensive Toys), Sashi (Soul-6 +dps 1280%, fire-6 +gold 640%, Earth-8 +9000% Treats, Splashing Cash, More Treats)
+Runes: 
+
+* Ana G (Air-5 +dps 640%, Earth-6 +gold 640%, Water-5 +Treasure Hunter 1200%)
+* Dr. A (Earth-6 +dps 1280%, Soul-6 +gold 640%, Air-5 +Wisdom Extraction and Gold Fillings 1200%)
+* Jiaol (Earth-8 +dps 1.28e4%, Soul-8 +dps 1.28e4%, Fire-7 +level 1750, Air-8 +Eternal Waterfall 350%)
+* Langl (Fire-6 +dps 1280%, Water-6 +gold 640%, Soul-7 +gold 1e6%)
+* Mogra (Water-6 +dps 1280%, Air-6 +gold 640%, Fire-8 +1e13% Ring Leader)
+* Santa (Water-5 +dps 640%, Air-6 +gold 640%, Fire-6 +3000% Expensive Toys)
+* Sashi (Soul-6 +dps 1280%, Fire-6 +gold 640%, Earth-8 +Treats, Splashing Cash, More Treats 9000%)
+* Twins (Earth-6 +dps 1280%, Soul-6 +gold 640%, Air-6 +Power of Two 250%)
 
 **Requires DPS ??? (less with Oona): Finished with e1292 dps, e82%, Mission Adrenaline 3000% 1.25e18 Idols**
 
