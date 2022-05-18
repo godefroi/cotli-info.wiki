@@ -91,11 +91,16 @@ Morrigan Max Level: 16725
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (35), Olympian Training (10).
 
-Runes: Alacrity (Water-6 +gold 640%, Soul-6 Scoundrel and Scamp +3000%), Arenvarr (Fire-3 +gold 80%, Earth-6 +3000% Unearthly Riches and Shared Curse),
-       Dr. Almquist (Soul-6 +640% gold), Dr. Evil (), The Evanescent (Soul-5 +650% dps, Fire-5 +640% dps, Earth-3 +2e4% Candle in the Window),
-       Frankie the Demon Crooner (), Gemthel the Gourmet (), Gwendolyn (Soul-5 +640% click dmg, Earth-4 +1e5% The Hunt Rides),
-       Mogra (Water-5 +640% dps, Air-5 +320% gold, Fire-8 +1e13% Ring Leader), Morrigan (Soul-5 +1600% dps, Fire-4 +800% dps, Water-6 +1500 max level),
-       Rosoidae (), Torakichi (Air-4 +2% Serial Copycat)
+Runes: 
+
+* Alacry (Water-6 +gold 640%, +Soul-6 Scoundrel and Scamp 3000%)
+* Arenvr (Fire-3 +gold 80%, Earth-6 +Unearthly Riches and Shared Curse 3000%)
+* Dr. A (Soul-6 +gold 640%)
+* Evane (Soul-5 +dps 650%, Fire-5 +dps 640%, Earth-3 +Candle in the Window 2e4%)
+* Gwend (Soul-5 +click dmg 640%, Earth-4 +The Hunt Rides 1e5%)
+* Mogra (Water-5 +dps 640%, Air-5 +gold 320%, Fire-8 +Ring Leader 1e13%)
+* Morri (Soul-5 +dps 1600%, Fire-4 +dps 800%, Water-6 +1500 max level),
+* Torakichi (Air-4 +Serial Copycat 2%)
 
 **Requires DPS e965.  DPS: e954, Click: e975, e63%, 2.88e15 Idols, Mission Adrenaline: 1000%, Used 530 Buffs for Gemthel.  Lingering Buffs: 1.36e10% dps, 2075% gold, +435% of dps to click, +1220% crit click**
 
