@@ -99,7 +99,7 @@ Jiaol         Kris              Mindy
 Adina
 ```
 
-### Moon
+### Moon: Area 1700
 
 Jim starts in formation and can't be moved.  Only Crusader adjacent to Jim in his column can do DPS.  Jim clones spawn randomly and when defeated turn into 2 more Jim clones.  Every boss is replaced by the new Floating Moon.
 
