@@ -46,7 +46,7 @@ Mindy             Agent              X
 
 ## **T4**
 
-### The Machine Stops
+### The Machine Stops: Area 1600
 
 Only Human Crusaders.  Debris falls from sky damaging Crusaders by 95% health every 5 seconds.  Every 20 seconds, random crusader will pontificate (disable all adjacent crusader Formation Abilities).
 
@@ -100,7 +100,7 @@ Xochi             Crow               Mindy
 ```
 
 
-### For Whom the Bell Tolls
+### For Whom the Bell Tolls: Area 1300 and 850 EP
 
 Superhero tagged crusaders can't be used.  Only crusaders with 850 or more personal EP can be used.  Every crusaders is an island actually.  Crusaders only provide DPS and upgrades if not adjacent to any other crusaders.  A bell occupies a spot in the formation.  It tolls every 10 seconds and kills a random crusader.
 
