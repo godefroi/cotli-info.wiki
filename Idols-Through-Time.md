@@ -2,47 +2,35 @@
 
 ## **Free Play Farming**
 
-### DPS: e1370, Gold: e237%
+### DPS: e2800, Gold: e2802%
 
 ```
 Jiaol
-                           Sashi
-Hildr             Alacr             X
+                           Mogra
+Sashi             Kanga             XXXXX
          Odile             Karen
 Imani             Tiern             Mindy
                            Langl
-Santa
+Hildr
 ```
 
 
-### Gold For Setting Up Area 5 (SAVED FORMATION 4)
-
-```
-Jiaol
-                           Sashi
-Hildr             Alacr             X
-         Odile             Karen
-Imani             Tiern             Mindy
-                           Langl
-Santa
-```
-
-
-### Zero DPS Farm Odile Charges (SAVED FORMATION 5)
+### Zero/1e50 DPS Farm Odile Charges (SAVED FORMATION 5)
 
 * Pull TMs off the field
+* Disable "My Friend Thomas" on Langley.
 * If your DPS doesn't drop to zero after the infects are out try hitting "upgrade them all" and making sure Dr. Evil's eyepatch is leveled appropriately.
-* Disable A79's projectile and explosions as well as Alacrity's metaphorphosis.
-* Desyncing Odile and Mindy's Hippos by disabling/enabling Hippos on Odile can also increase efficiency as does having Dros in the formation.
+* Desyncing Odile and Mindy's Hippos by disabling/enabling Hippos on Odile can also increase efficiency as does having Drosenthes in the formation.
+* If you have 1e50 base dps, get to area 250-260 (T1-4) or wherever you aren't insta-killing the boss to farm.
 
 ```
 XXXXX
+                           XXXXX
+Jiaol             Mindy             Agent
+         XXXXX             Odile
+XXXXX             Dr.E              Langl
                            Hildr
-XXXXX             Euodi             Zuzce
-         Mindy             Dr. E
-XXXXX             Odile             Jiaol
-                           Agent
-XXXXX
+Dros
 ```
 
 ## **T4**
