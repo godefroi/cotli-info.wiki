@@ -1,25 +1,28 @@
 # **Gardner's of the Galaxy**
 
-## DPS: e712
+## DPS: e2800, Gold: e1582%+
 
 ```
-                  Langl
-         Tiern             Santa
-Vampi             Twins             Jiaol
-         Mindy             Ana G
-Mildr             Alacr             RR
+                  Sashi
+         Mogra             Alacr
+Jiaol             Kanga             Karen
+         Hildr             Langl
+Imani             Odile             Mindy
 
-                  Evene
+                  Tiern
 ```
 
-## Supposedly Best - Karen propagating Center of Universe via Tiernan
+
+## Odile Farming:
+
+Remember to turn off Langley's `My Friend Thomas` and Agent 79's `Hidden Pistol`.
 
 ```
-                  Kaine
-         Twins             Jiaol
-Tiern             Alacr             Langl
-         Karen             Ana G
-Mindy             Mildr             Santa
+                  Mindy
+         XXXXX             Odile
+XXXXX             Dr. E             Agent
+         Jiaol             Hildr
+Drose             Alacr             Langl
 
-                  Evene
+                  Sashi
 ```
