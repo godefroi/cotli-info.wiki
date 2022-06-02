@@ -122,7 +122,7 @@ Robot tagged Crusaders cannot be used.  The formation has been changed.  Invisib
 
 Strategy was to use Gemthel to give everyone projectile power.  The rest was all about dps with Karens click dmg for clicks.  Did not do Odile farming.
 
-Jiaolong Max Level: ????
+Jiaolong Max Level: 19925
 
 Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (90), Olympian Training (80).
 
