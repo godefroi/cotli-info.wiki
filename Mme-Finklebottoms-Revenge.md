@@ -93,14 +93,14 @@ Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Mont
 
 Runes: 
 
-* Alacry (Water-6 +gold 640%, +Soul-6 Scoundrel and Scamp 3000%)
-* Arenvr (Fire-3 +gold 80%, Earth-6 +Unearthly Riches and Shared Curse 3000%)
+* Alacr (Water-6 +gold 640%, +Soul-6 Scoundrel and Scamp 3000%)
+* Arenv (Fire-3 +gold 80%, Earth-6 +Unearthly Riches and Shared Curse 3000%)
 * Dr. A (Soul-6 +gold 640%)
 * Evane (Soul-5 +dps 650%, Fire-5 +dps 640%, Earth-3 +Candle in the Window 2e4%)
 * Gwend (Soul-5 +click dmg 640%, Earth-4 +The Hunt Rides 1e5%)
 * Mogra (Water-5 +dps 640%, Air-5 +gold 320%, Fire-8 +Ring Leader 1e13%)
 * Morri (Soul-5 +dps 1600%, Fire-4 +dps 800%, Water-6 +1500 max level),
-* Torakichi (Air-4 +Serial Copycat 2%)
+* Torak (Air-4 +Serial Copycat 2%)
 
 **Requires DPS e965.  DPS: e954, Click: e975, e63%, 2.88e15 Idols, Mission Adrenaline: 1000%, Used 530 Buffs for Gemthel.  Lingering Buffs: 1.36e10% dps, 2075% gold, +435% of dps to click, +1220% crit click**
 
@@ -112,4 +112,44 @@ Rosoi BEE                  Torak GGG                    Alacr L7L7L1            
              X                          Arenv L6L5L6                    Dr. E L7L1L1
                            Gemth EEE                    Mogra BL7L7
                                         Evane BL6B
+```
+
+## **T5**
+
+### Taken: Area 1400
+
+Robot tagged Crusaders cannot be used.  The formation has been changed.  Invisible Mullog monsters randomly spawn and can't be hurt until clicked to be made visible.  Mullogs can only be killed by projectile damage. Only Crusaders with 1000 or more personal EP can be used.  Thugs with annoying abilities spawn.  Neel Leeson occupies a spot in the formation and buffs the DPS by 10% for each thug killed, stacking additively.
+
+Strategy was to use Gemthel to give everyone projectile power.  The rest was all about dps with Karens click dmg for clicks.  Did not do Odile farming.
+
+Jiaolong Max Level: ????
+
+Talents affecting Crusader Level: 10K Training (MAX), Bonus Training (MAX), Montage Training (MAX), Magical Training (90), Olympian Training (80).
+
+Runes: 
+
+* Alacr (Fire-7 +dps 2560%, Water-8 +gold 2560%, +Soul-8 Scoundrel and Scamp 1.2e4%)
+* Gemth ()
+* Hildr (Fire-7 +dps 2560%, Water-8 +gold 2560%, Soul-11 +Mead Powered 100%)
+* Imani (Water-8 +dps 5120%, Air-8 +dps 5120%, Fire-5 +Marked for Death 1200%)
+* Jiaol (Earth-11 +dps 1.02e5%, Soul-10 +dps 5.12e4%, Fire-10 +max level 2500, Air-13 +Eternal Waterfall 1e4%)
+* Karen (Water-12 +Center of the Universe 5000%)
+* Langl (Fire-7 +dps 2560%, Water-10 +gold 1.02e4%, Soul-11 +Flip the Switch 1000),
+* Mindy (Fire-11 +Mimic 5.5%)
+* Mogra (Water-8 +dps 5120%, Air-8 +gold 2560%, Fire-10 +Ring Leader 1.00e17%)
+* Odile (Fire-7 +dps 2560%, Water-10 +gold 1.02e4%, Soul-10 +Quad Loop of Death 50%)
+* Sashi (Soul-8 +dps 5120%, Fire-9 +gold 5120%, Earth-10 +Treats, Splashing Cash, and More Treats 8.1e4%)
+
+**Requires DPS e???.  DPS: e2286, Click: e2068, Gold: e218%, 2.35e22 Idols, Used 60 Speed Buffs for Gemthel.
+
+
+```
+Jiaol L8L8L8                    Mogra L1L7L8
+                Gemth EEE
+                                Sashi L8L8L8                    Mindy L8L9L1
+                XXXXX                           Langl L7L7L7
+                                Alacr L8L8L7                    Karen L5L4L7
+                Odile L7L1L1
+                                Hildr L7L8L7
+Imani L11L7L1               
 ```
